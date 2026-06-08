@@ -1,0 +1,17 @@
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost:8080/'
+app.forceGlobalSecureRequests = false
+
+database.default.hostname = localhost
+database.default.database = inventory_db
+database.default.username = root
+database.default.password = 
+database.default.port = 3306
+database.default.DBDriver = MySQLi
+database.default.DBPrefix = 
+database.default.charset = utf8mb4
+database.default.DBDebug = true
+database.default.cacheOn = false
+database.default.cacheDir = 
+database.default.pConnect = false
