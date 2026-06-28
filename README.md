@@ -7,17 +7,14 @@ E-Inventory adalah sebuah sistem manajemen inventaris barang berbasis web yang d
 
 ## Skema Relasi Tabel Database
 Berikut adalah skema relasi tabel database yang dirancang menggunakan fitur Designer pada phpMyAdmin:
-
-![Skema Relasi Database](https://via.placeholder.com/800x400.png?text=Screenshot+Skema+Relasi+Database+phpMyAdmin)
-*(Silakan ganti link di atas dengan screenshot Desainer database phpMyAdmin Anda)*
+<img width="674" height="405" alt="Cuplikan layar 2026-06-28 150408" src="https://github.com/user-attachments/assets/e9875212-1de8-46de-9026-552d09084c6d" />
 
 ---
 
 ## Uji Coba API (Error 401 - Unauthorized)
 Sistem ini menggunakan proteksi Bearer Token. Berikut adalah tampilan saat mencoba mengakses endpoint API yang diproteksi lewat Postman tanpa menyertakan token yang valid:
+<img width="413" height="227" alt="Cuplikan layar 2026-06-28 150903" src="https://github.com/user-attachments/assets/74385f1c-2296-43f0-b869-ca834011b215" />
 
-![Uji Coba API Gagal](https://via.placeholder.com/800x400.png?text=Screenshot+Postman+Error+401+Unauthorized)
-*(Silakan ganti link di atas dengan screenshot Postman Anda saat mendapatkan Error 401)*
 
 ---
 
@@ -25,60 +22,24 @@ Sistem ini menggunakan proteksi Bearer Token. Berikut adalah tampilan saat menco
 
 ### 1. Halaman Login
 Halaman awal untuk autentikasi admin sebelum masuk ke sistem.
-![Halaman Login](https://via.placeholder.com/800x400.png?text=Screenshot+Halaman+Login)
+<img width="959" height="449" alt="Cuplikan layar 2026-06-28 144840" src="https://github.com/user-attachments/assets/5dc8b310-f300-421d-ace4-65c5f7957de6" />
+
 
 ### 2. Halaman Dashboard Admin
 Menampilkan statistik ringkas mengenai total produk, total stok, dan peringatan stok rendah.
-![Halaman Dashboard](https://via.placeholder.com/800x400.png?text=Screenshot+Halaman+Dashboard)
+<img width="959" height="452" alt="Cuplikan layar 2026-06-28 150020" src="https://github.com/user-attachments/assets/448f3f5e-e2dc-4b3f-a764-f92d3ea54289" />
+
 
 ### 3. Tampilan Form Modal (Tambah/Edit Data)
 Formulir interaktif dalam bentuk modal untuk menambah atau mengubah data produk/kategori/supplier.
-![Form Modal](https://via.placeholder.com/800x400.png?text=Screenshot+Form+Modal+Tambah+Edit)
+<img width="958" height="451" alt="Cuplikan layar 2026-06-28 150119" src="https://github.com/user-attachments/assets/ae78d385-11ad-4ebe-bf1b-feacd3335437" />
 
-### 4. Visualisasi Data pada Tabel (TailwindCSS)
-Tampilan data dalam bentuk tabel yang rapi dan responsif menggunakan utilitas TailwindCSS.
-![Visualisasi Data Tabel](https://via.placeholder.com/800x400.png?text=Screenshot+Tabel+Data+TailwindCSS)
 
----
-
-## Petunjuk Instalasi
-
-### Prasyarat
-- XAMPP (Apache & MySQL)
-- Node.js & NPM
-
-### Langkah-langkah Menjalankan Proyek:
-
-#### 1. Persiapan Backend (PHP)
-- Pindahkan folder `Sistem Manajemen Inventaris Barang` ke direktori `C:\xampp\htdocs\`.
-- Jalankan **Apache** dan **MySQL** melalui XAMPP Control Panel.
-- Buka browser dan akses `http://localhost/phpmyadmin`.
-- Buat database baru bernama `inventory_db`.
-- Import file `backend/database.sql` ke dalam database tersebut.
-- Backend dapat diakses melalui URL: `http://localhost/Sistem%20Manajemen%20Inventaris%20Barang/backend/`.
-
-#### 2. Persiapan Frontend (VueJS)
-- Buka terminal/command prompt.
-- Masuk ke direktori frontend:
-  ```bash
-  cd "C:\xampp\htdocs\Sistem Manajemen Inventaris Barang\frontend"
-  ```
-- Install dependencies:
-  ```bash
-  npm install
-  ```
-- Jalankan server development:
-  ```bash
-  npm run dev
-  ```
-- Aplikasi akan berjalan di `http://localhost:3000`.
-
----
 
 ## Link Demo & Video Presentasi
 
-- **Link Demo Aplikasi:** [Klik di Sini](https://example.com/demo)
-- **Link Video Presentasi:** [Klik di Sini](https://youtube.com/watch?example)
+- **Link Demo Aplikasi:** [Klik di Sini](https://sistemmanajemeninventarisbarangweb2.my.id/)
+- **Link Video Presentasi:** [Klik di Sini](https://youtu.be/Nxe7Kwwj_d8?si=8HN7v6y3uL5btDpV)
 
 ---
 *Dibuat untuk memenuhi tugas studi kasus sistem manajemen inventaris.*
